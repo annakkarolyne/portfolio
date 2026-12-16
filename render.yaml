@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: ana-caroline-bugatto
+    runtime: static
+    staticPublishPath: ./site
