@@ -2,9 +2,21 @@
 
 Site em HTML e CSS puros, sem etapa de build.
 
-- `site/index.html`: a página inteira
-- `site/img/`: foto e telas dos projetos
-- `render.yaml`: configuração da hospedagem no Render
+No ar em https://ana-caroline-bugatto.onrender.com
+
+```
+PORTIFOLIO/
+├── site/                  tudo o que vai para a internet
+│   ├── index.html         textos e estrutura da página
+│   ├── css/estilo.css     cores, letras e layout
+│   ├── js/site.js         transições, menu e projetos
+│   └── img/
+│       ├── ana.jpg        foto original
+│       ├── ana-recorte.webp  foto recortada, em tons de roxo
+│       └── projetos/      telas dos projetos
+├── render.yaml            configuração da hospedagem
+└── README.md              este guia
+```
 
 Para ver no computador:
 
