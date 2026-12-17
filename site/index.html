@@ -57,12 +57,17 @@
 <section id="projetos">
  <h2 class="entra">Meus projetos</h2>
  <div class="abas" role="tablist" aria-label="Projetos">
-  <button role="tab" id="aba-health" aria-controls="health" aria-selected="true">HealthCare</button>
+  <button role="tab" id="aba-psi" aria-controls="psi" aria-selected="true">Site de psicologia</button>
+  <button role="tab" id="aba-health" aria-controls="health" aria-selected="false" tabindex="-1">HealthCare</button>
   <button role="tab" id="aba-factory" aria-controls="factory" aria-selected="false" tabindex="-1">SmartFactory</button>
   <button role="tab" id="aba-vendas" aria-controls="vendas" aria-selected="false" tabindex="-1">Painel de Vendas</button>
  </div>
  <div class="palco">
-  <article role="tabpanel" id="health" aria-labelledby="aba-health">
+  <article role="tabpanel" id="psi" aria-labelledby="aba-psi">
+   <img src="img/projetos/psicologia.webp" width="1365" height="630" alt="Abertura do site de um psicólogo, em tons de marrom, com a frase “Quando a dor encontra palavra” e um botão para o WhatsApp">
+   <div><h3>Site de psicologia</h3><p>Site para um psicólogo, com cartão digital para o Instagram, lista de espera e um painel com senha onde ele vê os pedidos.</p><p class="tec">HTML, CSS, JavaScript, Node.js, Express, SQLite</p><p class="links"><span>Projeto para cliente, com testes automáticos</span></p></div>
+  </article>
+  <article role="tabpanel" id="health" aria-labelledby="aba-health" hidden>
    <img src="img/projetos/healthcare.webp" width="1365" height="630" alt="Tela inicial do HealthCare com atalhos para pacientes, médicos, consultas e financeiro">
    <div><h3>HealthCare</h3><p>Sistema para clínicas: pacientes, agenda, prontuários e pagamentos. Cada pessoa só abre o que é dela.</p><p class="tec">Java, Spring Boot, PostgreSQL, Docker</p><p class="links"><a href="https://healthcare-api-iv3z.onrender.com/swagger-ui/index.html">Abrir a API</a><a href="https://github.com/annakkarolyne/healthcare-api">Ver o código</a></p><small>Pode levar um minuto para acordar.</small></div>
   </article>
@@ -76,7 +81,7 @@
   </article>
  </div>
  <div class="mais entra">
-  <div><h3>Precify</h3><p>Meu TCC: um aplicativo que ajuda MEIs da área de beleza a calcular o preço dos serviços.</p></div>
+  <div><h3>Precify</h3><p>Meu TCC: um aplicativo que ajuda MEIs da área de beleza a calcular o preço dos serviços. <a href="https://precify-woad.vercel.app">Abrir o app</a></p></div>
   <div><h3>User Management API</h3><p>Cadastro e login seguros, com áreas só do administrador. <a href="https://github.com/annakkarolyne/usermanagement">Ver o código</a></p></div>
  </div>
 </section>
