@@ -41,16 +41,34 @@ for(const b of $$('.bt'))b.addEventListener('pointerenter',e=>{
   const r=b.getBoundingClientRect();b.style.setProperty('--x',e.clientX-r.left+'px');b.style.setProperty('--y',e.clientY-r.top+'px');
 });
 
-// Troca de projeto
-const abas=$$('[role=tab]');
-function abrir(nova){
-  const antes=abas.findIndex(a=>a.getAttribute('aria-selected')==='true'),depois=abas.indexOf(nova);
-  if(antes===depois)return;
-  document.documentElement.style.setProperty('--lado',depois>antes?1:-1);
-  const trocar=()=>{for(const a of abas){const sim=a===nova;a.setAttribute('aria-selected',sim);a.tabIndex=sim?0:-1;document.getElementById(a.getAttribute('aria-controls')).hidden=!sim}};
-  document.startViewTransition&&!calmo.matches?document.startViewTransition(trocar):trocar();
+// Projetos: a página desce e eles passam para o lado
+const trilho=$('#projetos'),faixa=$('.faixa'),cards=$$('.card'),atual=$('#atual'),avanco=$('#avanco');
+const largo=matchMedia('(min-width: 641px)');
+let curso=0;
+function medir(){
+  const prende=largo.matches&&!calmo.matches;
+  trilho.classList.toggle('prende',prende);
+  faixa.style.transform='';
+  curso=prende?Math.max(0,faixa.scrollWidth-innerWidth):0;
+  trilho.style.height=prende?innerHeight+curso+'px':'';
+  mover();
 }
-abas.forEach((a,i)=>{
-  a.addEventListener('click',()=>abrir(a));
-  a.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=abas[(i+d+abas.length)%abas.length];n.focus();abrir(n)}});
+function mover(){
+  let p;
+  if(curso){
+    p=Math.min(1,Math.max(0,-trilho.getBoundingClientRect().top/curso));
+    faixa.style.transform=`translate3d(${-p*curso}px,0,0)`;
+  }else p=faixa.scrollLeft/Math.max(1,faixa.scrollWidth-faixa.clientWidth);
+  const i=Math.round(p*(cards.length-1));
+  cards.forEach((c,n)=>c.classList.toggle('no-centro',n===i));
+  atual.textContent=String(i+1).padStart(2,'0');
+  avanco.style.setProperty('--p',p);
+}
+// Quem navega pelo teclado vê o projeto em que está
+faixa.addEventListener('focusin',e=>{
+  if(!curso)return;
+  const n=cards.indexOf(e.target.closest('.card'));
+  scrollTo(0,trilho.offsetTop+curso*n/(cards.length-1));
 });
+addEventListener('scroll',mover,{passive:true});faixa.addEventListener('scroll',mover,{passive:true});
+addEventListener('resize',medir);largo.addEventListener('change',medir);addEventListener('load',medir);medir();
