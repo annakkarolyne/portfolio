@@ -43,7 +43,7 @@ h1{font-size:clamp(46px,7.2vw,98px);line-height:.98;margin:14px 0 22px}
 .retrato img{position:relative;width:100%;mask:linear-gradient(#000 66%,transparent 97%),linear-gradient(90deg,#000 84%,transparent);mask-composite:intersect}
 
 /* O que faço */
-.faz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(28px,5vw,80px)}.faz h2{font-size:clamp(26px,2.6vw,34px)}.faz p{margin-top:10px;color:var(--suave);max-width:20em}
+.faz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,80px)}.faz h2{font-size:clamp(26px,2.6vw,34px)}.faz p{margin-top:10px;color:var(--suave);max-width:20em}
 
 /* Sobre */
 .sobre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px clamp(32px,7vw,110px);align-items:start}
