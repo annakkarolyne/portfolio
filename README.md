@@ -1,6 +1,6 @@
 # Portfólio de Ana Caroline Bugatto
 
-Site em HTML e CSS puros, sem etapa de build.
+Site em HTML, CSS e JavaScript puros, sem etapa de build.
 
 No ar em https://ana-caroline-bugatto.onrender.com
 
@@ -25,3 +25,17 @@ python -m http.server 8321 --directory site
 ```
 
 Depois abra http://localhost:8321.
+
+## Processo do projeto
+
+1. **Primeira versão:** página única com apresentação, experiência, projetos e contato, publicada no Render.
+2. **Novo design:** fundo único em tons de roxo, foto recortada, passagens suaves entre as partes e arquivos organizados em pastas.
+3. **Novos projetos:** entrada do site de psicologia e do link do Precify.
+4. **Projetos para o lado:** no computador, a rolagem da página move os projetos na horizontal; no celular, a pessoa arrasta com o dedo.
+5. **Foco em desenvolvimento:** textos e serviços voltados só para sites e sistemas.
+
+## Cuidados
+
+- Funciona no computador e no celular.
+- Os projetos podem ser percorridos pelo teclado.
+- Os movimentos são desligados para quem prefere menos animação no aparelho.
