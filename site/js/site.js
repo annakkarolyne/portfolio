@@ -6,7 +6,7 @@ let quadro,indo=false,ultimo=0;
 const parar=()=>{cancelAnimationFrame(quadro);indo=false};
 function deslizar(alvo){
   parar();
-  const de=scrollY,para=Math.min(alvo.id==='inicio'?0:alvo.getBoundingClientRect().top+de-(innerWidth<641?44:20),document.documentElement.scrollHeight-innerHeight);
+  const de=scrollY,para=Math.min(alvo.id==='inicio'?0:alvo.getBoundingClientRect().top+de,document.documentElement.scrollHeight-innerHeight);
   if(calmo.matches)return scrollTo(0,para);
   const tempo=Math.min(1300,650+Math.abs(para-de)*.22),t0=performance.now();
   const passo=t=>{
@@ -43,13 +43,14 @@ for(const b of $$('.bt'))b.addEventListener('pointerenter',e=>{
 
 // Projetos: a página desce e eles passam para o lado
 const trilho=$('#projetos'),faixa=$('.faixa'),cards=$$('.card'),atual=$('#atual'),avanco=$('#avanco');
-const largo=matchMedia('(min-width: 641px)');
+const largo=matchMedia('(min-width: 641px) and (min-height: 560px)');
 let curso=0;
 function medir(){
   const prende=largo.matches&&!calmo.matches;
   trilho.classList.toggle('prende',prende);
   faixa.style.transform='';
-  curso=prende?Math.max(0,faixa.scrollWidth-innerWidth):0;
+  const fim=cards.at(-1),tela=document.documentElement.clientWidth;
+  curso=prende?Math.max(0,fim.offsetLeft+fim.offsetWidth+cards[0].offsetLeft-tela):0;
   trilho.style.height=prende?innerHeight+curso+'px':'';
   mover();
 }
@@ -66,7 +67,7 @@ function mover(){
 }
 // Quem navega pelo teclado vê o projeto em que está
 faixa.addEventListener('focusin',e=>{
-  if(!curso)return;
+  if(!curso||!e.target.matches(':focus-visible'))return;
   const n=cards.indexOf(e.target.closest('.card'));
   scrollTo(0,trilho.offsetTop+curso*n/(cards.length-1));
 });

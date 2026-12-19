@@ -12,7 +12,7 @@ PORTIFOLIO/
 │   ├── js/site.js         transições, menu e projetos
 │   └── img/
 │       ├── ana.jpg        foto original
-│       ├── ana-recorte.webp  foto recortada, em tons de roxo
+│       ├── ana-natural.webp  foto recortada, com as cores naturais
 │       └── projetos/      telas dos projetos
 ├── render.yaml            configuração da hospedagem
 └── README.md              este guia
@@ -33,6 +33,7 @@ Depois abra http://localhost:8321.
 3. **Novos projetos:** entrada do site de psicologia e do link do Precify.
 4. **Projetos para o lado:** no computador, a rolagem da página move os projetos na horizontal; no celular, a pessoa arrasta com o dedo.
 5. **Foco em desenvolvimento:** textos e serviços voltados só para sites e sistemas.
+6. **Cores firmes:** lilás, roxo e uva no lugar do fundo escuro com brilhos, foto em cores naturais, nome em destaque e tecnologias organizadas com foco em back-end.
 
 ## Cuidados
 

@@ -8,39 +8,72 @@
 <meta property="og:title" content="Ana Caroline Bugatto, desenvolvedora full stack">
 <meta property="og:description" content="Sites e sistemas, da tela ao banco de dados. Americana, SP.">
 <meta property="og:url" content="https://ana-caroline-bugatto.onrender.com/">
-<meta name="theme-color" content="#0f0818">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%237a3fd6'/%3E%3Cpath d='M9 23l7-15 7 15M12 18h8' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#cbb2ff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%236a2fd0'/%3E%3Cpath d='M9 23l7-15 7 15M12 18h8' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/estilo.css">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css?v=5">
 </head>
 <body>
 <header id="menu">
  <a class="marca" href="#inicio">Ana Caroline</a>
- <nav aria-label="Principal"><i id="marcador"></i><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav>
+ <nav aria-label="Principal"><i id="marcador"></i><a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#uso">O que uso</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
 </header>
 
 <main>
-<svg class="linha" viewBox="0 0 100 400" preserveAspectRatio="none" aria-hidden="true"><path d="M104 8C60 30 108 62 70 84S-14 112 6 160 108 190 96 246 4 270 10 326 70 372 104 384"/><path d="M104 14C52 36 100 70 62 90S-22 122 -2 168 100 200 88 254 -6 282 2 336 62 380 104 392"/></svg>
-
 <section class="inicio" id="inicio">
  <div class="fala">
-  <p class="ola">Oi, eu sou a</p>
-  <h1>Ana Caroline</h1>
-  <p class="sub">Desenvolvedora full stack</p>
-  <p>Crio sites e sistemas, da tela ao banco de dados.</p>
+  <h1>Ana<br>Caroline</h1>
+  <p>Desenvolvedora full stack com foco em back-end. Crio sites e sistemas, da tela ao banco de dados.</p>
   <div class="botoes"><a class="bt cheio" href="#projetos">Ver meus projetos</a><a class="bt" href="#contato">Falar comigo</a></div>
  </div>
- <div class="retrato"><img src="img/ana-recorte.webp" width="1104" height="1104" alt="Ana Caroline, de cabelo castanho liso com franja e blusa preta, sob luz violeta" fetchpriority="high"></div>
+ <div class="retrato"><img src="img/ana-natural.webp" width="1104" height="1104" alt="Ana Caroline, de cabelo castanho liso com franja e blusa preta, diante de um arco roxo" fetchpriority="high"></div>
 </section>
 
-<section class="faz" id="servicos">
- <div class="entra"><h2>Sites</h2><p>Páginas leves, bonitas no celular e no computador.</p></div>
- <div class="entra"><h2>Sistemas</h2><p>Login, cadastros, agenda, pagamentos e relatórios, do seu jeito.</p></div>
+<section id="projetos" class="trilho" aria-labelledby="titulo-projetos">
+ <div class="fixo">
+  <div class="cabeca"><h2 id="titulo-projetos">Meus projetos</h2><p class="dica" aria-hidden="true"><span class="pc">continue rolando</span><span class="cel">arraste para o lado</span> <b>→</b></p><p class="contador" aria-hidden="true"><b id="atual">01</b> / 06</p></div>
+  <div class="faixa">
+  <article class="card">
+   <figure><img src="img/projetos/healthcare.webp" width="1365" height="630" alt="Tela inicial do HealthCare com atalhos para pacientes, médicos, consultas e financeiro" loading="lazy"></figure>
+   <div class="ficha"><h3>HealthCare</h3><div><p>Sistema para clínicas: pacientes, agenda, prontuários e pagamentos. Cada pessoa só abre o que é dela.</p><p class="tec">Java, Spring Boot, PostgreSQL, Docker</p><p class="links"><a href="https://healthcare-api-iv3z.onrender.com/swagger-ui/index.html">Abrir a API</a><a href="https://github.com/annakkarolyne/healthcare-api">Ver o código</a></p><small>Pode levar um minuto para acordar.</small></div></div>
+  </article>
+  <article class="card">
+   <figure><img src="img/projetos/psicologia.webp" width="1365" height="630" alt="Abertura do site de um psicólogo, em tons de marrom, com a frase “Quando a dor encontra palavra” e um botão para o WhatsApp" loading="lazy"></figure>
+   <div class="ficha"><h3>Site de psicologia</h3><div><p>Site para um psicólogo, com cartão digital para o Instagram, lista de espera e um painel com senha onde ele vê os pedidos.</p><p class="tec">HTML, CSS, JavaScript, Node.js, Express, SQLite</p><p class="links"><span>Projeto para cliente, com testes automáticos</span></p></div></div>
+  </article>
+  <article class="card">
+   <figure><img src="img/projetos/smartfactory.webp" width="1357" height="630" alt="Painel do SmartFactory com o estado de cinco máquinas e o índice de produção" loading="lazy"></figure>
+   <div class="ficha"><h3>SmartFactory</h3><div><p>Painel que acompanha as máquinas de uma fábrica simulada em tempo real, sem recarregar a página.</p><p class="tec">React, TypeScript, Node.js, Socket.io</p><p class="links"><a href="https://smartfactory-dashboard-liard.vercel.app">Abrir a demo</a><a href="https://github.com/annakkarolyne/smartfactory-dashboard">Ver o código</a></p><small>Pode levar um minuto para acordar.</small></div></div>
+  </article>
+  <article class="card">
+   <figure><img src="img/projetos/vendas-1.webp" width="777" height="433" alt="Relatório com receita total, ticket médio, pedidos e produtos mais vendidos" loading="lazy"></figure>
+   <div class="ficha"><h3>Painel de Vendas</h3><div><p>Dados de vendas fictícias, limpos e organizados até virarem um relatório fácil de ler.</p><p class="tec">Python, PostgreSQL, Power BI</p><p class="links"><a href="https://github.com/annakkarolyne/painel-de-vendas">Ver o código</a></p></div></div>
+  </article>
+  <article class="card">
+   <figure><div class="capa" aria-hidden="true"><span>Precify</span></div></figure>
+   <div class="ficha"><h3>Precify</h3><div><p>Meu TCC: um aplicativo que ajuda MEIs da área de beleza a calcular o preço dos serviços.</p><p class="tec">Aplicativo web</p><p class="links"><a href="https://precify-woad.vercel.app">Abrir o app</a></p></div></div>
+  </article>
+  <article class="card">
+   <figure><div class="capa" aria-hidden="true"><span>User Management API</span></div></figure>
+   <div class="ficha"><h3>User Management API</h3><div><p>Cadastro e login seguros, com áreas só do administrador.</p><p class="tec">Java, Spring Boot, Spring Security, JWT</p><p class="links"><a href="https://github.com/annakkarolyne/usermanagement">Ver o código</a></p></div></div>
+  </article>
+  </div>
+  <div class="barra" aria-hidden="true"><i id="avanco"></i></div>
+ </div>
 </section>
 
-<section class="sobre" id="sobre">
+<section id="uso"><div class="campo"><div class="dentro duas">
+ <div class="entra"><h2>O que eu uso</h2><p class="forte">Java, Spring Boot, Spring Security, APIs REST, PostgreSQL, MySQL e Docker</p></div>
+ <div class="resto entra">
+  <div><h3>Também uso</h3><p>Node.js, TypeScript, React e Git</p></div>
+  <div><h3>Dados</h3><p>Python e Power BI</p></div>
+  <div><h3>Estudando</h3><p>AWS</p></div>
+ </div>
+</div></div></section>
+
+<section id="sobre"><div class="campo"><div class="dentro duas">
  <div class="entra">
   <h2>Sobre mim</h2>
   <p>Estudo Análise e Desenvolvimento de Sistemas e venho do comércio, onde aprendi a ouvir as pessoas antes de propor uma solução.</p>
@@ -51,52 +84,13 @@
   <li><span>jan. 2025 a mai. 2026</span><strong>Gerente de loja, Heluá Modas</strong>Liderança da equipe, metas e atendimento</li>
   <li><span>dez. 2021 a abr. 2023</span><strong>Vendedora, Kalunga</strong>Atendimento e vendas</li>
  </ol>
-</section>
+</div></div></section>
 
-<section id="projetos" class="trilho" aria-labelledby="titulo-projetos">
- <div class="fixo">
-  <div class="cabeca"><h2 id="titulo-projetos">Meus projetos</h2><p class="dica" aria-hidden="true"><span class="pc">continue rolando</span><span class="cel">arraste para o lado</span> <b>→</b></p><p class="contador" aria-hidden="true"><b id="atual">01</b> / 06</p></div>
-  <div class="faixa">
-  <article class="card">
-   <figure><img src="img/projetos/psicologia.webp" width="1365" height="630" alt="Abertura do site de um psicólogo, em tons de marrom, com a frase “Quando a dor encontra palavra” e um botão para o WhatsApp" loading="lazy"></figure>
-   <div><span class="num">01</span><h3>Site de psicologia</h3><p>Site para um psicólogo, com cartão digital para o Instagram, lista de espera e um painel com senha onde ele vê os pedidos.</p><p class="tec">HTML, CSS, JavaScript, Node.js, Express, SQLite</p><p class="links"><span>Projeto para cliente, com testes automáticos</span></p></div>
-  </article>
-  <article class="card">
-   <figure><img src="img/projetos/healthcare.webp" width="1365" height="630" alt="Tela inicial do HealthCare com atalhos para pacientes, médicos, consultas e financeiro" loading="lazy"></figure>
-   <div><span class="num">02</span><h3>HealthCare</h3><p>Sistema para clínicas: pacientes, agenda, prontuários e pagamentos. Cada pessoa só abre o que é dela.</p><p class="tec">Java, Spring Boot, PostgreSQL, Docker</p><p class="links"><a href="https://healthcare-api-iv3z.onrender.com/swagger-ui/index.html">Abrir a API</a><a href="https://github.com/annakkarolyne/healthcare-api">Ver o código</a></p><small>Pode levar um minuto para acordar.</small></div>
-  </article>
-  <article class="card">
-   <figure><img src="img/projetos/smartfactory.webp" width="1357" height="630" alt="Painel do SmartFactory com o estado de cinco máquinas e o índice de produção" loading="lazy"></figure>
-   <div><span class="num">03</span><h3>SmartFactory</h3><p>Painel que acompanha as máquinas de uma fábrica simulada em tempo real, sem recarregar a página.</p><p class="tec">React, TypeScript, Node.js, Socket.io</p><p class="links"><a href="https://smartfactory-dashboard-liard.vercel.app">Abrir a demo</a><a href="https://github.com/annakkarolyne/smartfactory-dashboard">Ver o código</a></p><small>Pode levar um minuto para acordar.</small></div>
-  </article>
-  <article class="card">
-   <figure><img src="img/projetos/vendas-1.webp" width="777" height="433" alt="Relatório com receita total, ticket médio, pedidos e produtos mais vendidos" loading="lazy"></figure>
-   <div><span class="num">04</span><h3>Painel de Vendas</h3><p>Dados de vendas fictícias, limpos e organizados até virarem um relatório fácil de ler.</p><p class="tec">Python, PostgreSQL, Power BI</p><p class="links"><a href="https://github.com/annakkarolyne/painel-de-vendas">Ver o código</a></p></div>
-  </article>
-  <article class="card">
-   <figure><div class="capa" aria-hidden="true"><span>Precify</span></div></figure>
-   <div><span class="num">05</span><h3>Precify</h3><p>Meu TCC: um aplicativo que ajuda MEIs da área de beleza a calcular o preço dos serviços.</p><p class="tec">Aplicativo web</p><p class="links"><a href="https://precify-woad.vercel.app">Abrir o app</a></p></div>
-  </article>
-  <article class="card">
-   <figure><div class="capa" aria-hidden="true"><span>User Management API</span></div></figure>
-   <div><span class="num">06</span><h3>User Management API</h3><p>Cadastro e login seguros, com áreas só do administrador.</p><p class="tec">Java, Spring Boot, Spring Security, JWT</p><p class="links"><a href="https://github.com/annakkarolyne/usermanagement">Ver o código</a></p></div>
-  </article>
-  </div>
-  <div class="barra" aria-hidden="true"><i id="avanco"></i></div>
- </div>
-</section>
-
-<section class="uso entra">
- <h2>O que eu uso</h2>
- <p>Java, Spring Boot, Node.js, TypeScript, React, Python, PostgreSQL, MySQL, Power BI, Docker e Git. Estudando AWS.</p>
-</section>
-
-<section class="contato" id="contato">
+<section id="contato"><div class="campo"><div class="dentro">
  <h2 class="entra">Vamos conversar?</h2>
- <a class="email" href="mailto:anacbugatto@gmail.com">anacbugatto@gmail.com</a>
- <p class="links"><a href="https://www.linkedin.com/in/ana-caroline-bugatto-580336299/">LinkedIn</a><a href="https://github.com/annakkarolyne">GitHub</a></p>
-</section>
+ <p class="falar"><a class="email" href="mailto:anacbugatto@gmail.com">anacbugatto@gmail.com</a><a href="https://www.linkedin.com/in/ana-caroline-bugatto-580336299/">LinkedIn</a><a href="https://github.com/annakkarolyne">GitHub</a></p>
+</div></div></section>
 </main>
-<script src="js/site.js"></script>
+<script src="js/site.js?v=5"></script>
 </body>
 </html>
