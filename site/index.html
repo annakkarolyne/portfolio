@@ -8,12 +8,12 @@
 <meta property="og:title" content="Ana Caroline Bugatto, desenvolvedora full stack">
 <meta property="og:description" content="APIs e sistemas em Java e Spring Boot. Americana, SP.">
 <meta property="og:url" content="https://ana-caroline-bugatto.onrender.com/">
-<meta name="theme-color" content="#17181c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23bba6ff'/%3E%3Cpath d='M9 23l7-15 7 15M12 18h8' fill='none' stroke='%2317181c' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1d3fdb">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231d3fdb'/%3E%3Cpath d='M9 23l7-15 7 15M12 18h8' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/estilo.css?v=8">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css?v=11">
 </head>
 <body>
 <header id="menu">
@@ -26,23 +26,23 @@
  <div class="fala">
   <h1>Ana Caroline Bugatto</h1>
   <p class="cargo">Desenvolvedora full stack com foco em back-end</p>
-  <p>Construo APIs e sistemas em Java e Spring Boot: login seguro, regras de negócio, banco de dados e testes. Aqui, um pedido passando por dentro de um deles.</p>
-  <div class="acoes"><a class="bt" href="#projetos">Ver projetos</a><a href="https://github.com/annakkarolyne">GitHub</a><a href="https://www.linkedin.com/in/ana-caroline-bugatto-580336299/">LinkedIn</a></div>
+  <div><p>Construo APIs e sistemas em Java e Spring Boot: login seguro, regras de negócio, banco de dados e testes. Veja abaixo um pedido passando por dentro de um deles.</p>
+  <div class="acoes"><a class="bt" href="#projetos">Ver projetos</a><a href="https://github.com/annakkarolyne">GitHub</a><a href="https://www.linkedin.com/in/ana-caroline-bugatto-580336299/">LinkedIn</a></div></div>
  </div>
  <div>
   <div class="sistema" role="group" aria-label="Demonstração: agendar uma consulta no HealthCare">
    <div class="casos"><p>Agendar uma consulta</p><button type="button" data-caso="livre" aria-pressed="true">Horário livre</button><button type="button" data-caso="ocupado" aria-pressed="false">Horário ocupado</button><button type="button" data-caso="anonimo" aria-pressed="false">Sem login</button></div>
-   <div class="miolo">
     <ol class="camadas">
-    <li><button type="button" aria-pressed="false"><strong>Lê o token</strong><span>JwtAuthenticationFilter</span></button></li>
+    <li><button type="button" aria-pressed="false"><strong>Lê o token</strong><span>JwtAuthentication<wbr>Filter</span></button></li>
     <li><button type="button" aria-pressed="false"><strong>Confere o perfil</strong><span>SecurityConfig</span></button></li>
     <li><button type="button" aria-pressed="false"><strong>Recebe o pedido</strong><span>ConsultaController</span></button></li>
     <li><button type="button" aria-pressed="false"><strong>Aplica a regra</strong><span>ConsultaService</span></button></li>
     <li><button type="button" aria-pressed="false"><strong>Guarda no banco</strong><span>PostgreSQL</span></button></li>
     </ol>
+   <div class="miolo">
     <pre class="codigo" tabindex="0" aria-label="Código da etapa escolhida"></pre>
+    <div class="resposta" aria-live="polite"><p><b>201 Created</b><span>Consulta agendada</span></p><pre tabindex="0" aria-label="Resposta da API"></pre></div>
    </div>
-   <div class="resposta" aria-live="polite"><p><b>201 Created</b><span>Consulta agendada</span></p><pre tabindex="0" aria-label="Resposta da API"></pre></div>
   </div>
   <p class="nota">Simulação com dados fictícios. O código é do projeto <a href="https://github.com/annakkarolyne/healthcare-api">HealthCare</a>, resumido para caber na tela.</p>
  </div>
@@ -89,7 +89,7 @@ public ResponseEntity&lt;List&lt;UserDTO&gt;&gt; getAllUsers() {
 <section id="uso"><div class="campo"><div class="dentro uso">
  <h2>Stack</h2>
  <dl>
-  <div class="forte"><dt>Back-end</dt><dd>Java, Spring Boot, Spring Security, APIs REST</dd></div>
+  <div class="forte"><dt>Back-end</dt><dd>Java</dd><dd>Spring Boot</dd><dd>Spring Security</dd><dd>APIs REST</dd></div>
   <div><dt>Banco de dados</dt><dd>PostgreSQL, MySQL</dd></div>
   <div><dt>Testes e ambiente</dt><dd>JUnit, Docker, Git</dd></div>
   <div><dt>Também uso</dt><dd>Node.js, TypeScript, React, Python, Power BI</dd></div>
@@ -100,7 +100,7 @@ public ResponseEntity&lt;List&lt;UserDTO&gt;&gt; getAllUsers() {
 <section id="sobre"><div class="campo"><div class="dentro">
  <div>
   <h2>Sobre mim</h2>
-  <div class="eu"><img src="img/ana.jpg" width="460" height="460" alt="Ana Caroline, de cabelo castanho liso com franja e blusa preta" loading="lazy"><div><p>Estudo Análise e Desenvolvimento de Sistemas e venho do comércio, onde aprendi a ouvir as pessoas antes de propor uma solução.</p><p>Estou aberta a projetos e a vagas de estágio ou júnior, em Campinas e região ou remoto.</p></div></div>
+  <div class="eu"><img src="img/ana.jpg" width="460" height="460" alt="Ana Caroline, de cabelo castanho liso com franja e blusa preta" loading="lazy"><div><p>Estudo Análise e Desenvolvimento de Sistemas e venho do comércio, onde aprendi a ouvir as pessoas antes de propor uma solução.</p><p>Estou aberta a projetos e a vagas de estágio ou júnior, em Campinas e região ou remoto.</p><dl class="fatos"><dt>Inglês</dt><dd>Intermediário</dd></dl></div></div>
  </div>
  <ol>
   <li><span>2025 até hoje</span><strong>Análise e Desenvolvimento de Sistemas</strong>Fatec Americana “Ministro Ralph Biasi”</li>
@@ -114,7 +114,7 @@ public ResponseEntity&lt;List&lt;UserDTO&gt;&gt; getAllUsers() {
  <p class="falar"><a class="email" href="mailto:anacbugatto@gmail.com">anacbugatto@gmail.com</a><a href="https://www.linkedin.com/in/ana-caroline-bugatto-580336299/">LinkedIn</a><a href="https://github.com/annakkarolyne">GitHub</a></p>
 </div></div></section>
 </main>
-<script src="js/site.js?v=8"></script>
-<script src="js/sistema.js?v=8"></script>
+<script src="js/site.js?v=11"></script>
+<script src="js/sistema.js?v=11"></script>
 </body>
 </html>

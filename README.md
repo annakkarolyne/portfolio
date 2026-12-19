@@ -34,6 +34,7 @@ Depois abra http://localhost:8321.
 4. **Projetos para o lado:** no computador, a rolagem da página move os projetos na horizontal; no celular, a pessoa arrasta com o dedo.
 5. **Foco em desenvolvimento:** textos e serviços voltados só para sites e sistemas.
 6. **Cara de sistema:** abertura com um pedido passando pelas camadas do HealthCare, código real do projeto e tecnologias organizadas com foco em back-end.
+7. **Visual em azul e branco:** abertura em tela cheia, etapas do sistema em linha e projetos em blocos largos.
 
 ## Cuidados
 
