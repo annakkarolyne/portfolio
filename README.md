@@ -10,9 +10,9 @@ PORTIFOLIO/
 │   ├── index.html         textos e estrutura da página
 │   ├── css/estilo.css     cores, letras e layout
 │   ├── js/site.js         transições, menu e projetos
+│   ├── js/sistema.js      demonstração da abertura
 │   └── img/
-│       ├── ana.jpg        foto original
-│       ├── ana-natural.webp  foto recortada, com as cores naturais
+│       ├── ana.jpg        foto da parte Sobre
 │       └── projetos/      telas dos projetos
 ├── render.yaml            configuração da hospedagem
 └── README.md              este guia
@@ -33,7 +33,7 @@ Depois abra http://localhost:8321.
 3. **Novos projetos:** entrada do site de psicologia e do link do Precify.
 4. **Projetos para o lado:** no computador, a rolagem da página move os projetos na horizontal; no celular, a pessoa arrasta com o dedo.
 5. **Foco em desenvolvimento:** textos e serviços voltados só para sites e sistemas.
-6. **Cores firmes:** lilás, roxo e uva no lugar do fundo escuro com brilhos, foto em cores naturais, nome em destaque e tecnologias organizadas com foco em back-end.
+6. **Cara de sistema:** abertura com um pedido passando pelas camadas do HealthCare, código real do projeto e tecnologias organizadas com foco em back-end.
 
 ## Cuidados
 

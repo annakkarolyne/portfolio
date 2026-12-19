@@ -36,11 +36,6 @@ function marcar(){
 }
 addEventListener('scroll',marcar,{passive:true});addEventListener('resize',marcar);document.fonts?.ready.then(marcar);marcar();
 
-// A cor do botão nasce onde o cursor entra
-for(const b of $$('.bt'))b.addEventListener('pointerenter',e=>{
-  const r=b.getBoundingClientRect();b.style.setProperty('--x',e.clientX-r.left+'px');b.style.setProperty('--y',e.clientY-r.top+'px');
-});
-
 // Projetos: a página desce e eles passam para o lado
 const trilho=$('#projetos'),faixa=$('.faixa'),cards=$$('.card'),atual=$('#atual'),avanco=$('#avanco');
 const largo=matchMedia('(min-width: 641px) and (min-height: 560px)');
@@ -62,7 +57,7 @@ function mover(){
   }else p=faixa.scrollLeft/Math.max(1,faixa.scrollWidth-faixa.clientWidth);
   const i=Math.round(p*(cards.length-1));
   cards.forEach((c,n)=>c.classList.toggle('no-centro',n===i));
-  atual.textContent=String(i+1).padStart(2,'0');
+  atual.textContent=i+1;
   avanco.style.setProperty('--p',p);
 }
 // Quem navega pelo teclado vê o projeto em que está
