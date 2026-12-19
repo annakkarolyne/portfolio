@@ -98,8 +98,8 @@ pre{font:400 14px/1.6 var(--mono);letter-spacing:-.02em;white-space:pre;overflow
 
 /* Contato */
 #contato{background:var(--azul);color:#fff}
-#contato h2{font-size:clamp(46px,8.4vw,150px);letter-spacing:-.055em;line-height:.98}
-.falar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 36px;margin-top:clamp(28px,3.6vw,56px);font-size:clamp(19px,1.8vw,26px);font-weight:600}.falar a{padding:9px 0}
+#contato .campo{padding-block:clamp(56px,5.5vw,88px)}
+.falar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 36px;margin-top:28px;font-size:clamp(18px,1.4vw,21px);font-weight:600}.falar a{padding:9px 0}
 .falar .email{padding:.6em 1em;border-radius:10px;background:#fff;color:var(--azul);text-decoration:none;transition:background .25s,color .25s}.falar .email:hover{background:var(--marinho);color:#fff}
 
 @media(max-width:1000px){.uso dl{grid-template-columns:repeat(2,minmax(0,1fr))}.uso .forte{grid-row:auto;grid-column:1/-1}#sobre .dentro{grid-template-columns:minmax(0,1fr)}.camadas button{padding-inline:8px}.camadas span{font-size:10.5px}}
